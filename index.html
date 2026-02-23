@@ -1,0 +1,1382 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px 'Helvetica Neue'; color: #181a1e; -webkit-text-stroke: #181a1e; background-color: #f4f6f9}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px 'Helvetica Neue'; color: #181a1e; -webkit-text-stroke: #181a1e; background-color: #f4f6f9; min-height: 18.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!doctype html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="es"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width,initial-scale=1" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;LASLLIAM (ES) — Escalas y tablas&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="description" content="LASLLIAM en español: escalas, descriptores y ejemplos por dominios." /&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>:root{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--bg:#0b1220;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--panel:#0f1a33;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--panel2:#111f3d;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--card:#0f1a33;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--text:#e8eefc;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--muted:#b9c6ea;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--line:#22335d;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--accent:#6ea8ff;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--accent2:#7cf3d6;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--warn:#ffcf5a;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--radius:16px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--shadow: 0 12px 30px rgba(0,0,0,.35);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--shadow2: 0 10px 24px rgba(0,0,0,.25);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>*{ box-sizing: border-box; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>html,body{ height:100%; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>body{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color:var(--text);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background:</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>radial-gradient(1200px 600px at 20% -10%, rgba(110,168,255,.35), transparent 55%),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>radial-gradient(900px 500px at 80% 0%, rgba(124,243,214,.20), transparent 60%),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>radial-gradient(900px 700px at 50% 115%, rgba(110,168,255,.18), transparent 55%),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>linear-gradient(180deg, var(--bg), #070b14 75%);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>overflow-x:hidden;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>a{ color:inherit; text-decoration:none; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>button{ font: inherit; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/* Layout */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.shell{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:grid;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>grid-template-columns: 320px 1fr;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>min-height:100vh;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/* Sidebar */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.sidebar{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>position: sticky;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>top:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>height:100vh;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:22px 18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-right:1px solid rgba(255,255,255,.08);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, rgba(17,31,61,.75), rgba(11,18,32,.35));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(10px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.brand{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-bottom:16px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.logo{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>width:42px;height:42px;border-radius:12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, rgba(110,168,255,.95), rgba(124,243,214,.65));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>box-shadow: var(--shadow2);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.brand h1{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>line-height:1.15;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>letter-spacing:.2px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.brand .sub{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:block;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color:var(--muted);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top:4px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-weight:500;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.search{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:14px 0 18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:10px 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius:14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.05);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.10);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.search input{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>width:100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>outline:none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background:transparent;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color:var(--text);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:13px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.search input::placeholder{ color: rgba(185,198,234,.70); }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.nav{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top:8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>flex-direction:column;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.nav-section{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:10px 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius:14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.03);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.08);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.nav-section .title{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color:rgba(185,198,234,.9);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:0 0 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>letter-spacing:.3px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>text-transform:uppercase;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.nav a{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>justify-content:space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:9px 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius:12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color:var(--text);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:13px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>transition: background .15s ease, border-color .15s ease, transform .15s ease;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid transparent;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.nav a:hover{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(110,168,255,.10);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-color: rgba(110,168,255,.25);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>transform: translateY(-1px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.nav a.active{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(110,168,255,.16);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-color: rgba(110,168,255,.35);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.pill{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:11px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: rgba(232,238,252,.95);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:3px 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: 999px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.12);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.06);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/* Main */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.main{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:28px 28px 60px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.topbar{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:flex-start;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>justify-content:space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:16px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-bottom:18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.headline h2{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>letter-spacing:.2px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.headline p{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:8px 0 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: rgba(185,198,234,.92);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>max-width: 900px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>line-height:1.45;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.actions{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>flex-wrap:wrap;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>justify-content:flex-end;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.btn{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>cursor:pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:10px 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius:14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color:var(--text);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.06);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.12);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>transition: transform .15s ease, background .15s ease, border-color .15s ease;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:13px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>white-space:nowrap;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.btn:hover{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>transform: translateY(-1px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(110,168,255,.12);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-color: rgba(110,168,255,.26);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.btn.primary{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(110,168,255,.18);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-color: rgba(110,168,255,.35);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/* Cards */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.grid{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:grid;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>grid-template-columns: 1.25fr .75fr;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:16px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:start;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.card{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, rgba(15,26,51,.90), rgba(15,26,51,.55));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.09);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: var(--radius);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>box-shadow: var(--shadow);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>overflow:hidden;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.card .card-h{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:14px 16px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-bottom:1px solid rgba(255,255,255,.08);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>justify-content:space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.card .card-h h3{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>letter-spacing:.2px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.card .card-b{ padding:14px 16px; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.hint{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: rgba(185,198,234,.95);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:13px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>line-height:1.5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/* Diagram (SVG wrapper) */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.diagram-wrap{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding: 6px 6px 14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.diagram-toolbar{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>flex-wrap:wrap;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding: 12px 12px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>justify-content:space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.tag{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: rgba(232,238,252,.95);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.10);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.06);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:6px 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: 999px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.tag strong{ color: var(--accent2); font-weight:700; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/* Content view */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.view{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top:16px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.breadcrumbs{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>flex-wrap:wrap;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: rgba(185,198,234,.92);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin: 10px 0 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.crumb{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:4px 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius:999px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.10);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.05);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.crumb a{ color: rgba(232,238,252,.95); }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.section-title{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:flex-start;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>justify-content:space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin: 6px 0 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.section-title h3{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>letter-spacing:.2px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.section-title p{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:8px 0 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>max-width: 900px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: rgba(185,198,234,.92);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>line-height:1.5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.levels{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:grid;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(2, minmax(0, 1fr));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top: 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.level{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: 16px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.10);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.05);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>overflow:hidden;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.level .lh{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>justify-content:space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:10px 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-bottom:1px solid rgba(255,255,255,.08);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(110,168,255,.08);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.level .lh b{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:13px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>letter-spacing:.2px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.level .lb{ padding:10px 12px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.level ul{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding-left: 18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: rgba(232,238,252,.97);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>line-height:1.5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:13px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.level li{ margin: 6px 0; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/* Table */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>table{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>width:100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-collapse: separate;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-spacing: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>overflow:hidden;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: 16px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.10);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.04);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>th, td{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:10px 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>vertical-align:top;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-bottom:1px solid rgba(255,255,255,.08);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-right:1px solid rgba(255,255,255,.06);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:13px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>line-height:1.45;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>th{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(110,168,255,.10);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-weight:700;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: rgba(232,238,252,.98);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>text-align:left;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>tr:last-child td{ border-bottom:none; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>td:last-child, th:last-child{ border-right:none; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.table-title{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin: 14px 0 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: rgba(232,238,252,.98);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>letter-spacing:.2px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.badge{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:11px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:3px 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius:999px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.12);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.06);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: rgba(232,238,252,.95);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/* Footer */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.footer{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top: 18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: rgba(185,198,234,.85);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size:12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>line-height:1.45;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-top:1px solid rgba(255,255,255,.08);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding-top:12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/* Responsive */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>@media (max-width: 980px){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>.shell{ grid-template-columns: 1fr; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>.sidebar{ position:relative; height:auto; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>.grid{ grid-template-columns: 1fr; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>.levels{ grid-template-columns: 1fr; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>.actions{ justify-content:flex-start; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/* SVG nodes */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.node{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>cursor:pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>transition: transform .12s ease, opacity .12s ease;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>transform-origin: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.node:hover{ transform: translateY(-1px) scale(1.01); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.node rect{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>fill: rgba(255,255,255,.06);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>stroke: rgba(255,255,255,.14);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>stroke-width: 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>rx: 14;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>ry: 14;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.node.main rect{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>fill: rgba(110,168,255,.20);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>stroke: rgba(110,168,255,.40);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.node.group rect{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>fill: rgba(124,243,214,.10);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>stroke: rgba(124,243,214,.28);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.node.leaf rect{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>fill: rgba(255,255,255,.05);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>stroke: rgba(255,255,255,.12);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.node text{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>fill: rgba(232,238,252,.98);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-weight: 700;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>letter-spacing: .2px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.node .small{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: 11px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-weight: 650;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>fill: rgba(232,238,252,.95);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.edge{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>stroke: rgba(185,198,234,.40);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>stroke-width: 1.2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>fill:none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.edge2{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>stroke: rgba(110,168,255,.35);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>stroke-width: 1.4;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>fill:none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.edge3{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>stroke: rgba(124,243,214,.30);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>stroke-width: 1.2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>fill:none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.sr-only{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>position:absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>width:1px;height:1px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;div class="shell"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- SIDEBAR --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;aside class="sidebar" aria-label="Navegación principal"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="brand"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="logo" aria-hidden="true"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>LASLLIAM (ES)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="sub"&gt;Escalas · Descriptores · Ejemplos por dominios&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="search" role="search"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span aria-hidden="true"&gt;🔎&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;input id="q" type="search" placeholder="Buscar (p. ej., 'Lectura', 'cohesión', 'Wi-Fi')…" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;nav class="nav" id="nav"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="nav-section"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;p class="title"&gt;Inicio&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;a href="#/" data-route="/" class="active"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>Portada (mapa)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;Diagrama&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;a href="#/sobre" data-route="/sobre"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>Sobre el proyecto</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;Info&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="nav-section"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;p class="title"&gt;Alfabetización técnica&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;a href="#/tech/lpa" data-route="/tech/lpa"&gt;Conciencia lingüística y de lo impreso &lt;span class="pill"&gt;4.1.1&lt;/span&gt;&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;a href="#/tech/reading" data-route="/tech/reading"&gt;Lectura &lt;span class="pill"&gt;4.1.2&lt;/span&gt;&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;a href="#/tech/writing" data-route="/tech/writing"&gt;Escritura &lt;span class="pill"&gt;4.1.3&lt;/span&gt;&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="nav-section"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;p class="title"&gt;CLA + LUS (ejemplo)&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;a href="#/cla/reception/listening-announcements" data-route="/cla/reception/listening-announcements"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>Recepción oral · Anuncios e instrucciones &lt;span class="pill"&gt;Tabla&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="nav-section"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;p class="title"&gt;Competencias digitales&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;a href="#/digital/comm-collab" data-route="/digital/comm-collab"&gt;Comunicación y colaboración &lt;span class="pill"&gt;4.3.2&lt;/span&gt;&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;a href="#/digital/content" data-route="/digital/content"&gt;Creación y gestión de contenidos &lt;span class="pill"&gt;4.3.3&lt;/span&gt;&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;a href="#/digital/safety" data-route="/digital/safety"&gt;Seguridad &lt;span class="pill"&gt;4.3.4&lt;/span&gt;&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/nav&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="footer"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;&lt;span class="badge"&gt;Sugerencia&lt;/span&gt; Inserta este HTML en Google Sites como &lt;b&gt;Incrustación&lt;/b&gt; (URL) tras publicarlo.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top:8px;"&gt;Este prototipo incluye la arquitectura y un primer bloque completo (4.1) + un ejemplo de tabla por dominios.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/aside&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- MAIN --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;main class="main" aria-live="polite"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="topbar"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="headline"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;h2 id="pageTitle"&gt;Portada&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;p id="pageSubtitle"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>Mapa navegable de escalas LASLLIAM en español. Haz clic en cualquier nodo para abrir su tabla de descriptores y, cuando exista, sus ejemplos por dominios.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="actions"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;button class="btn" id="btnHome" type="button"&gt;Ir a portada&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;button class="btn primary" id="btnCopyLink" type="button"&gt;Copiar enlace interno&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="grid"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- Left big card --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;section class="card" id="leftCard"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;header class="card-h"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3 id="leftTitle"&gt;Estructura general (interactiva)&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;Clic para navegar&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/header&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="diagram-toolbar"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="tag"&gt;&lt;strong&gt;Consejo:&lt;/strong&gt; usa el buscador para filtrar páginas por palabras clave.&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="tag"&gt;Modo: &lt;strong&gt;Prototipo&lt;/strong&gt; (ampliable a 52 escalas)&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="card-b diagram-wrap" id="diagramHost"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- Right card --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;aside class="card" id="rightCard"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;header class="card-h"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Cómo usar este sitio&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;Guía rápida&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/header&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="card-b"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p class="hint"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>1) En la portada, pulsa un nodo.&lt;br/&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>2) Verás descriptores por niveles (1–4).&lt;br/&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>3) Cuando corresponda, se muestran tablas de ejemplos por dominios (personal, público, laboral, educativo).&lt;br/&gt;&lt;br/&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span class="badge"&gt;Implementado&lt;/span&gt; Alfabetización técnica (4.1) + un ejemplo CLA con tabla por dominios.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/aside&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;!-- Dynamic view --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;section class="view card" id="viewCard" style="margin-top:16px; display:none;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;header class="card-h"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;h3 id="viewHeader"&gt;Contenido&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="pill" id="viewPill"&gt;Sección&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/header&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="card-b" id="viewBody"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/***********************</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">     </span>* DATA (extensible)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">     </span>***********************/</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const PAGES = {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"/": {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>title: "Portada",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>subtitle: "Mapa navegable de escalas LASLLIAM en español. Haz clic en cualquier nodo para abrir su tabla de descriptores y, cuando exista, sus ejemplos por dominios.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>render: renderHome</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"/sobre": {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>title: "Sobre el proyecto",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>subtitle: "Información de uso, estructura y cómo incrustar este contenido en Google Sites.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>render: () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>return `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="breadcrumbs"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span class="crumb"&gt;&lt;a href="#/"&gt;Inicio&lt;/a&gt;&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span&gt;›&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span class="crumb"&gt;Sobre el proyecto&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="section-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h3&gt;Sobre el proyecto&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>Este sitio presenta una estructura navegable para difundir escalas LASLLIAM traducidas al español.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>El prototipo implementa la arquitectura completa y un primer bloque de contenidos (4.1: Alfabetización técnica),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>además de un ejemplo de tabla por dominios de la sección CLA.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="level" style="margin-top:12px;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;div class="lh"&gt;&lt;b&gt;Cómo integrarlo en Google Sites&lt;/b&gt;&lt;span class="pill"&gt;Recomendado&lt;/span&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;div class="lb"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;ol style="margin:0; padding-left:18px; line-height:1.6; font-size:13px;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;li&gt;Publica este archivo &lt;code&gt;index.html&lt;/code&gt; en la web (opciones típicas: GitHub Pages, Google Cloud Storage, Netlify).&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;li&gt;En Google Sites: &lt;b&gt;Insertar → Incrustar → Por URL&lt;/b&gt;.&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;li&gt;Pega la URL publicada. Ajusta el tamaño del marco (iframe) para que se vea el contenido completo.&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/ol&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="margin:10px 0 0; color:rgba(185,198,234,.92); font-size:13px;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>Si prefieres incrustación “por código”, Sites solo lo permite en algunos contextos/entornos, y aun así suele insertar un iframe.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>Lo más robusto es incrustar por URL.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="level" style="margin-top:12px;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;div class="lh"&gt;&lt;b&gt;Cómo ampliarlo a 52 escalas&lt;/b&gt;&lt;span class="pill"&gt;Siguiente paso&lt;/span&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;div class="lb"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;ul style="margin:0; padding-left:18px; line-height:1.6; font-size:13px;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;li&gt;Añadir nuevas rutas en el objeto &lt;code&gt;PAGES&lt;/code&gt;.&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;li&gt;Crear nodos adicionales en el diagrama (SVG) con su &lt;code&gt;route&lt;/code&gt;.&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;li&gt;Incorporar las tablas por dominios donde existan (personal/público/laboral/educativo).&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>/* 4.1 TECHNICAL LITERACY — fully translated block */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"/tech/lpa": {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>title: "Conciencia lingüística y de lo impreso (4.1.1)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>subtitle: "Alfabetización técnica · Descriptores por niveles (1–4).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>render: () =&gt; renderDescriptorPage({</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>breadcrumbs: ["Alfabetización técnica", "Conciencia lingüística y de lo impreso"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>pill: "4.1.1",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>heading: "Conciencia lingüística y de lo impreso",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>intro: "Base del acceso al código escrito: relación lengua oral–escrita, conciencia fonológica y organización de frases/textos.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>levels: {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>1: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede indicar la dirección de la escritura en la lengua que está aprendiendo (p. ej., de izquierda a derecha y de arriba abajo en escrituras latina y griega).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede distinguir signos lingüísticos (como palabras escritas) de signos no lingüísticos (como iconos o símbolos).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede identificar algunos fonemas iniciales de una palabra oral (p. ej., el fonema inicial de su propio nombre)."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>2: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Sabe que un fonema corresponde a un grafema.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede segmentar palabras con estructura silábica simple en fonemas (p. ej., “map” → “m-a-p”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede identificar el orden de los fonemas (p. ej., inicial y final) en palabras con estructura silábica simple.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede identificar palabras que riman en la lengua meta (p. ej., “book–cook”, “late–plate”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Sabe que algunos fonemas en la lengua meta pueden diferir de los de su primera lengua (p. ej., número de vocales; p/b para hablantes de árabe).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede sintetizar fonemas para formar palabras con estructura silábica simple (p. ej., “c-a-t” → “cat”)."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>3: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede sintetizar fonemas para formar una palabra con estructura silábica compleja (p. ej., “d-r-i-n-k” → “drink”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede analizar palabras con estructura silábica compleja en fonemas (p. ej., “plant” → “p-l-a-n-t”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede sintetizar palabras orales para formar oraciones cortas y simples.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Sabe que el orden de palabras puede variar entre lenguas (p. ej., la posición del verbo).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede segmentar oraciones orales cortas y simples en palabras (p. ej., “This-is-my-house”)."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>4: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Sabe que los mecanismos de cohesión son importantes para comprender textos (p. ej., “he”, “then”)."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>]</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>domainTable: {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>title: "Ejemplos por dominios (modelo de aplicación)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>note: "Ejemplos orientativos para contextualizar el descriptor en situaciones reales.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>headers: ["Dominio", "Ejemplo de aplicación"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>rows: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>["Personal", "Identificar el sonido inicial del nombre de un familiar; reconocer rimas en canciones conocidas."],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>["Público", "Reconocer que un texto se lee en un sentido concreto (cartelería municipal, avisos sencillos)."],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>["Laboral", "Distinguir palabras escritas de iconos en señalética básica; segmentar palabras clave de tareas rutinarias."],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>["Educativo", "Actividades de aula: segmentar palabras en fonemas; ordenar palabras para construir frases simples."]</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>]</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>})</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"/tech/reading": {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>title: "Lectura (4.1.2)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>subtitle: "Alfabetización técnica · Descriptores por niveles (1–4).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>render: () =&gt; renderDescriptorPage({</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>breadcrumbs: ["Alfabetización técnica", "Lectura"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>pill: "4.1.2",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>heading: "Lectura",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>intro: "Progresión desde el reconocimiento de palabras aprendidas hasta la lectura frase a frase de textos breves y simples, con apoyo de signos de puntuación y símbolos frecuentes.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>levels: {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>1: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede distinguir mayúsculas y minúsculas en palabras practicadas.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer números del 0 al 10 en cifras.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede reconocer números en textos personalmente relevantes como una dirección.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede reconocer palabras globales (de vista) practicadas (p. ej., días de la semana).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede reconocer algunos grafemas en palabras practicadas (p. ej., letras iniciales de su nombre)."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>2: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer palabras practicadas y palabras nuevas cortas con estructura silábica simple o muy frecuente aplicando la correspondencia grafema–fonema (p. ej., “son”, “sera”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede relacionar un grafema con el fonema correspondiente en palabras ortográficamente simples (p. ej., “hat”, “book”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer palabras practicadas reconociendo combinaciones de grafemas muy frecuentes.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer palabras practicadas aisladas con estructura silábica simple sintetizando sílabas (p. ej., “ora”, “doctor”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede reconocer la mayoría de los grafemas de una palabra, incluidos grafemas visualmente confusos (p. ej., b/d o f/t).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede reconocer grafemas en distintos tipos de letra y formatos impresos frecuentes (p. ej., cursiva).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede identificar y leer su propia escritura."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>3: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer oraciones cortas y simples si las palabras son ortográficamente simples.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede reconocer signos de puntuación de uso frecuente (p. ej., punto, signo de interrogación).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer con fluidez palabras con combinaciones frecuentes de grafemas y morfemas (ligados) frecuentes (p. ej., str-, -rk, plural -s).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer textos cortos y simples si hay pocas oraciones y la estructura sintáctica es simple.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer con fluidez palabras frecuentes usando procesos de lectura automatizados.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer con cierto esfuerzo palabras ortográficamente complejas (p. ej., polisílabas, grupos consonánticos o ortografía irregular)."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>4: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer con fluidez palabras con estructura silábica compleja (p. ej., “shirts”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer con fluidez frases cortas y simples usando procesos automatizados.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer, frase a frase, un texto breve y simple.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer símbolos matemáticos frecuentes (+, %, coma) en textos simples (como anuncios).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede utilizar signos de puntuación como ayuda para comprender un texto.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede leer oraciones simples de dos proposiciones con una palabra desconocida."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>]</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>})</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"/tech/writing": {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>title: "Escritura (4.1.3)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>subtitle: "Alfabetización técnica · Descriptores por niveles (1–4).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>render: () =&gt; renderDescriptorPage({</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>breadcrumbs: ["Alfabetización técnica", "Escritura"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>pill: "4.1.3",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>heading: "Escritura",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>intro: "Progresión desde la copia y el control básico del trazo hasta la escritura fluida de palabras, frases y oraciones simples, con algunos conectores y recursos de cohesión.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>levels: {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>1: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede distinguir rasgos principales de las letras (p. ej., el “rabito” de la p o el punto de la i) y usarlos al copiar y escribir.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir sobre una línea.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir números del 0 al 10 en cifras.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir en la dirección propia del sistema de escritura de la lengua meta (p. ej., de izquierda a derecha).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir su propio nombre y firma.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede copiar algunas palabras familiares."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>2: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar espacios para separar visualmente palabras.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede anotar palabras familiares con estructura silábica simple dictadas por otras personas (p. ej., “pane”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir palabras con estructura silábica simple aplicando la correspondencia fonema–grafema (p. ej., “book”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir letras en mayúscula y minúscula.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir palabras cortas con estructura silábica muy frecuente (p. ej., “hot”, “wet”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir números hasta 100 en cifras."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>3: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir palabras cortas con estructura silábica compleja pero frecuente (p. ej., “street”, “working”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede anotar palabras y frases familiares dichas por otras personas (p. ej., una cita por teléfono).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar mayúsculas según las convenciones de la lengua meta (p. ej., nombres; sustantivos en alemán).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir oraciones cortas y simples con palabras frecuentes y expresiones formulaicas."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>4: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir con fluidez palabras, frases y oraciones de uso frecuente.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir oraciones simples usando a veces un conector común (p. ej., “y”, “pero”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir números hasta 1000 en cifras.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar algunos mecanismos de cohesión de uso frecuente (p. ej., “él”, “después/entonces”)."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>]</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>})</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>/* CLA example with domain table */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"/cla/reception/listening-announcements": {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>title: "Recepción oral · Anuncios e instrucciones",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>subtitle: "Ejemplo de tabla por dominios (personal, público, laboral, educativo).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>render: () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>return `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="breadcrumbs"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span class="crumb"&gt;&lt;a href="#/"&gt;Inicio&lt;/a&gt;&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span&gt;›&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span class="crumb"&gt;CLA + LUS&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span&gt;›&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span class="crumb"&gt;Recepción oral&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span&gt;›&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span class="crumb"&gt;Anuncios e instrucciones&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="section-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h3&gt;Escala específica: Escuchar anuncios e instrucciones&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>Tabla de ejemplos por dominios para ilustrar el uso comunicativo en contextos</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>personal, público, laboral y educativo. (Prototipo: se pueden añadir todas las tablas del documento.)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;div style="text-align:right"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="pill"&gt;Tabla por dominios&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="table-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>Ejemplos por dominios</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span class="badge"&gt;Niveles 1–4&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;table&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;thead&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;th style="width:12%"&gt;Nivel&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;th&gt;Personal&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;th&gt;Público&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;th&gt;Laboral&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;th&gt;Educativo&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;/thead&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;tbody&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;&lt;b&gt;4&lt;/b&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Recomendaciones muy simples para tareas domésticas o una receta sencilla.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;En un hospital: “El médico viene, espere aquí.”; instrucciones médicas: “Tome estas pastillas dos veces al día”.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Órdenes, avisos, permisos y prohibiciones relacionadas con tareas del trabajo.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Documentos necesarios para matricular a (hijos) en la escuela; reglas de un juego educativo; invitación a reunión de estudiantes/familias.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Instrucciones de vecinos sobre dónde dejar la basura.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Ubicación de productos relevantes en un supermercado.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Ubicación de objetos en salas habituales (p. ej., almacén).&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Dónde comprar el libro del curso.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;&lt;i&gt;No aplicable&lt;/i&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Llegada del tren anunciada por megafonía; “Próxima parada…”&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Hora de apertura del comedor en una fábrica grande.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Hora de cierre del edificio escolar.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;&lt;b&gt;3&lt;/b&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Puntos principales de un mensaje breve cara a cara: “El ascensor no funciona”.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Menú de una cafetería: “Hoy servimos pasta”.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Cambio en días/turnos de trabajo.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Cancelación de clases: “Mañana no hay clase”.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Acciones como “Para”, “Cierra la puerta”, con apoyo visual/gestos.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Dónde ir o qué documentos presentar en un servicio público.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Procedimiento manual simple.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Instrucciones de tareas simples (emparejar palabras con imágenes).&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;&lt;b&gt;2&lt;/b&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Reconocer palabras/frases familiares en un mensaje breve: “cerrado”.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;En una tienda: “abierto”; prohibición de fumar; documentos a mostrar.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Nombres de lugares/objetos/tareas; “Mira, así”; avisos “¡No, peligro!”.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Nombres de lugares/objetos/personas; petición de firmar un formulario.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;&lt;b&gt;1&lt;/b&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Información relevante en una palabra/expresión con apoyo visual/gestual: “Pase”.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Número de turno en sala de espera.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Nombre de una herramienta o actividad frecuente.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;td&gt;Nombre de útiles de escritura o actividad practicada: “Escribe”.&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;/tbody&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/table&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="footer"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span class="badge"&gt;Nota&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>Este es un ejemplo de tabla por dominios. El mismo patrón se replica en todas las escalas específicas que incluyen tablas.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>/* DIGITAL SKILLS — translated */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"/digital/comm-collab": {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>title: "Competencias digitales · Comunicación y colaboración (4.3.2)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>subtitle: "Descriptores traducidos por niveles (1–4).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>render: () =&gt; renderDescriptorPage({</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>breadcrumbs: ["Competencias digitales", "Comunicación y colaboración"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>pill: "4.3.2",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>heading: "Comunicación y colaboración",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>intro: "Capacidades digitales para comunicarse, compartir contenido y usar plataformas simples de manera progresivamente autónoma.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>levels: {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>1: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede identificar y usar los iconos de reproducir, pausar y detener.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede hacer fotos.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar el móvil para comunicarse oralmente (p. ej., llamada telefónica).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede comunicarse con programas audiovisuales con apoyo (p. ej., videollamada).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar claves visuales (iconos) para realizar tareas cotidianas simples y practicadas (p. ej., comprar billetes en una máquina).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede identificar los iconos de funciones básicas en un dispositivo (p. ej., icono de una app o del navegador).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede identificar iconos de redes sociales conocidas (p. ej., Instagram).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede entender claves visuales para interactuar (emojis, fotos, GIFs)."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>2: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar archivos audiovisuales (reproducir, pausar y detener).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede reenviar información a otras personas (fotos, audios/vídeos, textos).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar la lista de contactos para llamar a alguien.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede comunicarse con programas audiovisuales de forma asíncrona con apoyo (p. ej., mensaje de voz).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar claves visuales para interactuar (emojis, fotos, GIFs)."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>3: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede compartir contenido multimedia (p. ej., álbum de fotos, diapositivas) con apoyo.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede añadir un nuevo contacto a la lista de contactos.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede participar en grupos de mensajería basada en texto con apoyo (p. ej., grupo de clase).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede realizar tareas cotidianas simples y practicadas en una plataforma digital (p. ej., sacar dinero de un cajero; comprar billetes reconociendo e introduciendo información básica).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar ajustes básicos para gestionar una cuenta de red social con apoyo (p. ej., salir de un grupo).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar una cuenta de correo electrónico."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>4: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede crear archivos audiovisuales (p. ej., un mensaje de vídeo corto).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede compartir contenido multimedia (p. ej., álbum de fotos, diapositivas).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede gestionar una lista de contactos (p. ej., añadir favoritos).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede participar en grupos de mensajería basada en texto (p. ej., grupo de aprendices).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar plataformas o apps digitales simples (p. ej., pedir taxi, app de autobús).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar software simple y personalmente relevante (p. ej., procesador de texto en línea).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede gestionar una cuenta de redes sociales (p. ej., descargar una app).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede crear una cuenta de correo electrónico con apoyo."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>]</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>})</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"/digital/content": {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>title: "Competencias digitales · Creación y gestión de contenidos (4.3.3)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>subtitle: "Descriptores traducidos por niveles (1–4).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>render: () =&gt; renderDescriptorPage({</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>breadcrumbs: ["Competencias digitales", "Creación y gestión de contenidos"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>pill: "4.3.3",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>heading: "Creación y gestión de contenidos",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>intro: "Uso de herramientas para crear contenido (texto, audio, vídeo) y gestionar información (búsqueda, traducción, organización).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>levels: {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>1: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede escribir palabras copiándolas de un soporte impreso (p. ej., nombre, dirección en un formulario en línea).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede identificar iconos de sitios web o apps personalmente relevantes (p. ej., su banco).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede grabar mensajes multimedia (audio o vídeo) en el móvil con apoyo.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede identificar herramientas de traducción personalmente relevantes.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede identificar símbolos comunes del navegador y abrir el navegador.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede identificar los iconos de buscadores conocidos."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>2: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede crear contenido escrito básico (p. ej., un SMS con palabras practicadas).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar información numérica para tareas simples practicadas (p. ej., recargar saldo en una máquina/app).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar el teclado para escribir signos que requieren una sola tecla (p. ej., punto, #, +).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede grabar mensajes multimedia (audio o vídeo) en el móvil.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar herramientas digitales de traducción.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede recuperar webs relevantes usando el navegador con apoyo o comandos de voz.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar buscadores comunes con comandos de voz."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>3: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede teclear contenido escrito básico en un dispositivo (p. ej., copiándolo de un impreso).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar servicios en línea básicos con apoyo (p. ej., pedir cita médica, solicitar una reparación).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar diccionarios digitales con imágenes en una lengua conocida.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede encontrar información básica de relevancia personal usando buscadores con apoyo."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>4: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar herramientas de reconocimiento de texto (p. ej., Adobe Reader).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar reconocimiento de voz en una lengua familiar (p. ej., Siri).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede crear cuentas básicas en línea para servicios esenciales con apoyo (p. ej., pedir cita médica, solicitar una reparación).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede organizar un texto con herramientas digitales (p. ej., nuevo párrafo/página; añadir encabezados).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar plataformas y herramientas de aprendizaje de la alfabetización (p. ej., app de vocabulario).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede buscar tutoriales en vídeo para tareas básicas (p. ej., cocinar siguiendo una receta).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar buscadores muy comunes."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>]</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>})</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"/digital/safety": {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>title: "Competencias digitales · Seguridad (4.3.4)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>subtitle: "Descriptores traducidos por niveles (1–4).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>render: () =&gt; renderDescriptorPage({</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>breadcrumbs: ["Competencias digitales", "Seguridad"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>pill: "4.3.4",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>heading: "Seguridad",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>intro: "Conciencia de fiabilidad de la información, privacidad y gestión básica de contraseñas y redes Wi-Fi.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>levels: {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>1: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede detectar que algo va mal (p. ej., oye un pitido o ve un mensaje de error).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar una contraseña en dispositivos con apoyo (Face ID, patrón).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede identificar el símbolo de Wi-Fi."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>2: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede mantener la contraseña a salvo (p. ej., no compartirla).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede conectarse a una red Wi-Fi gratuita que no requiere registro con apoyo."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>3: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar ajustes básicos de seguridad en dispositivos con apoyo (p. ej., función de “bloquear”).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede cambiar la contraseña con apoyo.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede conectarse a una red Wi-Fi gratuita que no requiere registro."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>4: [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Comprende que no toda la información en internet es fiable.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede usar ajustes básicos de privacidad con apoyo para proteger información (p. ej., compartir ubicación mientras usa una app).",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede cambiar la contraseña.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>"Puede conectarse a una red Wi-Fi gratuita que requiere registro."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>]</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>})</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>};</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/***********************</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">     </span>* RENDER HELPERS</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">     </span>***********************/</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function renderDescriptorPage({breadcrumbs, pill, heading, intro, levels, domainTable}){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const crumbs = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="breadcrumbs"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="crumb"&gt;&lt;a href="#/"&gt;Inicio&lt;/a&gt;&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span&gt;›&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>${breadcrumbs.map((c,i)=&gt; `&lt;span class="crumb"&gt;${escapeHtml(c)}&lt;/span&gt;${i&lt;breadcrumbs.length-1?'&lt;span&gt;›&lt;/span&gt;':''}`).join('')}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>`;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const levelCards = Object.keys(levels).sort((a,b)=&gt;Number(b)-Number(a)).map(n=&gt;{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const items = levels[n].map(x=&gt; `&lt;li&gt;${escapeHtml(x)}&lt;/li&gt;`).join('');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>return `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="level"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="lh"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;b&gt;Nivel ${n}&lt;/b&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;span class="pill"&gt;${pill}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="lb"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;ul&gt;${items}&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}).join('');</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const tableHtml = domainTable ? `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="table-title"&gt;${escapeHtml(domainTable.title)} &lt;span class="badge"&gt;Dominios&lt;/span&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>${domainTable.note ? `&lt;p class="hint" style="margin:0 0 10px;"&gt;${escapeHtml(domainTable.note)}&lt;/p&gt;` : ``}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;table&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;thead&gt;&lt;tr&gt;${domainTable.headers.map(h=&gt;`&lt;th&gt;${escapeHtml(h)}&lt;/th&gt;`).join('')}&lt;/tr&gt;&lt;/thead&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;tbody&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>${domainTable.rows.map(r=&gt;`&lt;tr&gt;${r.map(c=&gt;`&lt;td&gt;${escapeHtml(c)}&lt;/td&gt;`).join('')}&lt;/tr&gt;`).join('')}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/tbody&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/table&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>` : '';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>${crumbs}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="section-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;${escapeHtml(heading)}&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p&gt;${escapeHtml(intro)}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div style="text-align:right"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;${pill}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="levels"&gt;${levelCards}&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>${tableHtml}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="footer"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="badge"&gt;Tip&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>Puedes enlazar desde Google Sites a rutas internas usando el fragmento (hash) de URL, por ejemplo: &lt;code&gt;#/tech/reading&lt;/code&gt;.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function renderHome(){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>// Diagram inserted into #diagramHost</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="breadcrumbs"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="crumb"&gt;Inicio&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span&gt;›&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="crumb"&gt;Portada&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="section-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Mapa de escalas LASLLIAM&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>Pulsa un nodo para navegar. En este prototipo están completos:</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;b&gt;4.1 Alfabetización técnica&lt;/b&gt; (tres escalas) y una tabla de ejemplo de CLA.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>El resto de nodos se pueden activar siguiendo el mismo patrón.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="level" style="margin-top:12px;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="lh"&gt;&lt;b&gt;Accesos rápidos&lt;/b&gt;&lt;span class="pill"&gt;Prototipo&lt;/span&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="lb"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div style="display:flex; gap:10px; flex-wrap:wrap;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;a class="btn" href="#/tech/lpa"&gt;Ir a 4.1.1&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;a class="btn" href="#/tech/reading"&gt;Ir a 4.1.2&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;a class="btn" href="#/tech/writing"&gt;Ir a 4.1.3&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;a class="btn" href="#/cla/reception/listening-announcements"&gt;Ver tabla por dominios (CLA)&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function escapeHtml(str){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return String(str)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.replaceAll("&amp;","&amp;amp;")</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.replaceAll("&lt;","&amp;lt;")</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.replaceAll("&gt;","&amp;gt;")</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.replaceAll('"',"&amp;quot;")</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.replaceAll("'","&amp;#039;");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/***********************</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">     </span>* SVG DIAGRAM</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">     </span>***********************/</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function mountDiagram(){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const host = document.getElementById("diagramHost");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (!host) return;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>host.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;svg viewBox="0 0 1200 520" width="100%" height="auto" role="img" aria-label="Diagrama LASLLIAM navegable"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;!-- Edges --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;path class="edge2" d="M600 70 L200 140" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;path class="edge2" d="M600 70 L600 140" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;path class="edge2" d="M600 70 L1000 140" /&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;!-- From middle to CLA branches --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;path class="edge3" d="M600 170 L420 240" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;path class="edge3" d="M600 170 L600 240" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;path class="edge3" d="M600 170 L780 240" /&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;!-- Tech literacy sub-branches --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;path class="edge" d="M200 170 L110 240" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;path class="edge" d="M200 170 L200 240" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;path class="edge" d="M200 170 L290 240" /&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;!-- Digital sub-branches --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;path class="edge" d="M1000 170 L910 240" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;path class="edge" d="M1000 170 L1000 240" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;path class="edge" d="M1000 170 L1090 240" /&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;!-- Root --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node main" data-route="/"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="520" y="30" width="160" height="52" rx="16" ry="16"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="600" y="62" text-anchor="middle"&gt;LASLLIAM&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;!-- Level 2 --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node group" data-route="/tech/lpa" aria-label="Alfabetización técnica"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="95" y="140" width="210" height="56"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="200" y="168" text-anchor="middle"&gt;Alfabetización&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="200" y="188" text-anchor="middle" class="small"&gt;técnica&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node group" data-route="/cla/reception/listening-announcements" aria-label="CLA y LUS"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="405" y="140" width="390" height="56"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="600" y="168" text-anchor="middle"&gt;Actividades comunicativas (CLA)&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="600" y="188" text-anchor="middle" class="small"&gt;y estrategias de uso (LUS)&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node group" data-route="/digital/comm-collab" aria-label="Competencias digitales"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="895" y="140" width="210" height="56"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="1000" y="168" text-anchor="middle"&gt;Competencias&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="1000" y="188" text-anchor="middle" class="small"&gt;digitales&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;!-- Level 3: Tech --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node leaf" data-route="/tech/lpa"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="40" y="240" width="140" height="56"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="110" y="266" text-anchor="middle"&gt;Conciencia&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="110" y="286" text-anchor="middle" class="small"&gt;impreso&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node leaf" data-route="/tech/reading"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="180" y="240" width="140" height="56"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="250" y="274" text-anchor="middle"&gt;Lectura&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node leaf" data-route="/tech/writing"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="320" y="240" width="140" height="56"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="390" y="274" text-anchor="middle"&gt;Escritura&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;!-- Level 3: CLA (placeholders + one active example) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node leaf" data-route="/cla/reception/listening-announcements"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="350" y="240" width="180" height="56"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="440" y="266" text-anchor="middle"&gt;Recepción&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="440" y="286" text-anchor="middle" class="small"&gt;(ejemplo)&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node leaf" data-route="/cla/reception/listening-announcements"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="530" y="240" width="180" height="56"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="620" y="266" text-anchor="middle"&gt;Producción&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="620" y="286" text-anchor="middle" class="small"&gt;(ruta ejemplo)&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node leaf" data-route="/cla/reception/listening-announcements"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="710" y="240" width="180" height="56"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="800" y="266" text-anchor="middle"&gt;Interacción&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="800" y="286" text-anchor="middle" class="small"&gt;(ruta ejemplo)&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;!-- Level 3: Digital --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node leaf" data-route="/digital/comm-collab"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="840" y="240" width="160" height="56"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="920" y="266" text-anchor="middle"&gt;Comunicación&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="920" y="286" text-anchor="middle" class="small"&gt;y colaboración&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node leaf" data-route="/digital/content"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="1000" y="240" width="160" height="56"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="1080" y="266" text-anchor="middle"&gt;Creación&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="1080" y="286" text-anchor="middle" class="small"&gt;y gestión&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;g class="node leaf" data-route="/digital/safety"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;rect x="920" y="310" width="160" height="56"&gt;&lt;/rect&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;text x="1000" y="344" text-anchor="middle"&gt;Seguridad&lt;/text&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/g&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/svg&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>`;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>host.querySelectorAll(".node").forEach(node =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>node.addEventListener("click", () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>const route = node.getAttribute("data-route");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>if (route) location.hash = "#" + route;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/***********************</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">     </span>* ROUTER</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">     </span>***********************/</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function getRoute(){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const hash = (location.hash || "#/").slice(1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return hash || "/";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function setActiveNav(route){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.querySelectorAll('[data-route]').forEach(a=&gt;{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>a.classList.toggle("active", a.getAttribute("data-route") === route);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function render(){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const route = getRoute();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const page = PAGES[route] || PAGES["/"];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>// Titles</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById("pageTitle").textContent = page.title;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById("pageSubtitle").textContent = page.subtitle || "";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>// Left card content</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const leftTitle = document.getElementById("leftTitle");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const diagramHost = document.getElementById("diagramHost");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const viewCard = document.getElementById("viewCard");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const viewHeader = document.getElementById("viewHeader");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const viewPill = document.getElementById("viewPill");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const viewBody = document.getElementById("viewBody");</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>setActiveNav(route);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (route === "/"){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// show diagram + home intro, hide view card</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>leftTitle.textContent = "Estructura general (interactiva)";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>viewCard.style.display = "none";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>diagramHost.style.display = "block";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>mountDiagram();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Render home content into viewCard? We keep it hidden; instead, we show home info in right? We'll inject into viewCard for accessibility if desired:</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// keep hidden.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// hide diagram, show view card with page content</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>diagramHost.style.display = "none";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>viewCard.style.display = "block";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>viewHeader.textContent = page.title;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>viewPill.textContent = route.startsWith("/tech/") ? "Alfabetización técnica"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                          </span>: route.startsWith("/digital/") ? "Competencias digitales"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                          </span>: route.startsWith("/cla/") ? "CLA + LUS"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                          </span>: "Sección";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>viewBody.innerHTML = page.render();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>// Always keep diagram mounted on home</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (route === "/") mountDiagram();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>// If user navigates to home, update view card content to home info</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (route === "/"){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>viewCard.style.display = "block";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>viewHeader.textContent = "Bienvenida";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>viewPill.textContent = "Portada";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>viewBody.innerHTML = PAGES["/"].render();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/***********************</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">     </span>* SEARCH</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">     </span>***********************/</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function setupSearch(){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const input = document.getElementById("q");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>input.addEventListener("input", () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const term = input.value.trim().toLowerCase();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const links = Array.from(document.querySelectorAll("#nav a[data-route]"));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>if (!term){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>links.forEach(a =&gt; a.style.display = "");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>return;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>links.forEach(a =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>const t = a.textContent.toLowerCase();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>a.style.display = t.includes(term) ? "" : "none";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/***********************</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">     </span>* BUTTONS</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">     </span>***********************/</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function setupButtons(){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById("btnHome").addEventListener("click", () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>location.hash = "#/";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById("btnCopyLink").addEventListener("click", async () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const route = getRoute();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const url = location.origin + location.pathname + "#"+route;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>try{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>await navigator.clipboard.writeText(url);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>toast("Enlace copiado.");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}catch(e){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>// fallback</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>prompt("Copia este enlace:", url);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function toast(msg){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const t = document.createElement("div");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>t.textContent = msg;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>Object.assign(t.style,{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>position:"fixed",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>left:"50%",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>bottom:"18px",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>transform:"translateX(-50%)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>background:"rgba(15,26,51,.95)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>border:"1px solid rgba(255,255,255,.12)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>color:"rgba(232,238,252,.98)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>padding:"10px 12px",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>borderRadius:"14px",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>boxShadow:"0 12px 28px rgba(0,0,0,.35)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>zIndex: 9999,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>fontSize:"13px"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.body.appendChild(t);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>setTimeout(()=&gt; t.remove(), 1800);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>window.addEventListener("hashchange", render);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// init</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>setupSearch();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>setupButtons();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>render();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
